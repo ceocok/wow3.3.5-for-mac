@@ -1,0 +1,5 @@
+{
+  "name": "wow3.3.5",
+  "description": "A modern web interface and AI assistant for configuring World of Warcraft 3.3.5a on macOS using modern clients (Winterspring/Hermes method).",
+  "requestFramePermissions": []
+}
